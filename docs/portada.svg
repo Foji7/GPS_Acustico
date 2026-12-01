@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 304" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">GPS acústico</title>
+  <desc id="descripcion">Portada del proyecto de posicionamiento por diferencia de tiempos de llegada con un parlante.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102335"/><stop offset="1" stop-color="#092026"/>
+    </linearGradient>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#bde7ec" stroke-opacity=".09" fill="none"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="304" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="304" fill="url(#bg)"/>
+    <rect x="660" width="540" height="304" fill="url(#g)"/>
+    <path d="M660 44v216" stroke="#8cd6d7" stroke-opacity=".22"/>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <path d="M55 42h34" stroke="#76e9ca" stroke-width="3" stroke-linecap="round"/>
+      <text x="101" y="47" font-size="13" font-weight="700" letter-spacing="3" fill="#8be2cf">MÉTODOS NUMÉRICOS / UN PARLANTE</text>
+      <text x="53" y="127" font-size="68" font-weight="750" fill="#f4fafa">GPS acústico</text>
+      <text x="57" y="170" font-size="22" fill="#afcdd1">Distancia en una línea por tiempos de llegada</text>
+      <rect x="55" y="220" width="139" height="36" rx="7" fill="#1a3947" stroke="#4c6e79"/>
+      <rect x="207" y="220" width="140" height="36" rx="7" fill="#1a3947" stroke="#4c6e79"/>
+      <rect x="360" y="220" width="185" height="36" rx="7" fill="#1a3947" stroke="#4c6e79"/>
+      <g font-size="14" font-weight="650" fill="#e0f6f5" text-anchor="middle">
+        <text x="124" y="243">ESP32-S3</text><text x="277" y="243">MAX9814</text><text x="453" y="243">PYTHON + USB</text>
+      </g>
+      <g text-anchor="middle">
+        <path d="M740 219H1120" stroke="#93c3ca" stroke-width="2" stroke-dasharray="5 6"/>
+        <path d="M740 208v22m380-22v22" stroke="#93c3ca" stroke-width="2"/>
+        <text x="930" y="250" fill="#afcdd1" font-size="13" letter-spacing="2">DISTANCIA A LA FUENTE</text>
+        <path d="M742 160h19l8-8l8 17l10-29l9 43l10-45l9 31l9-17l8 8h25" stroke="#82eacb" stroke-width="3" fill="none" stroke-linejoin="round"/>
+        <path d="M1010 160H1120" stroke="#ffbd84" stroke-width="2" stroke-dasharray="4 7"/><circle cx="1012" cy="160" r="5" fill="#ffbd84"/><circle cx="1065" cy="160" r="7" fill="#ffbd84"/><circle cx="1118" cy="160" r="9" fill="#ffbd84"/>
+        <circle cx="930" cy="160" r="17" fill="#e9f8f7" stroke="#81aeb8" stroke-width="5"/>
+        <path d="M930 177v21" stroke="#81aeb8" stroke-width="2"/>
+        <text x="791" y="111" fill="#82eacb" font-weight="700" font-size="15">PARLANTE</text>
+        <text x="1069" y="111" fill="#ffbd84" font-weight="700" font-size="15">TRAYECTORIA</text>
+        <text x="930" y="111" fill="#e9f8f7" font-weight="700" font-size="15">RECEPTOR</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "simulado": true,
+  "tipo": "DEMOSTRACION_SINTETICA_NO_EXPERIMENTO",
+  "archivo": "DEMO_SIMULADA.raw",
+  "fs_nominal_hz": 32000,
+  "fs_real_hz": 32000,
+  "adc_bits_utiles": 12,
+  "muestras_recibidas": 640000,
+  "tramas_perdidas": 0,
+  "desbordamientos_adc": 0,
+  "temporizacion_valida_sin_perdidas": true,
+  "nota": "Datos generados por un modelo matematico, NO del ESP32."
+}

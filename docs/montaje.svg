@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Montaje del receptor acústico</title>
+  <desc id="descripcion">Esquema de conexión. VDD a 3V3, OUT a GPIO4, GND a GND y USB de datos al computador.</desc>
+  <rect width="1000" height="360" rx="18" fill="#f1f7f8"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#163343">
+    <text x="36" y="43" font-size="13" font-weight="700" letter-spacing="2" fill="#17676a">ESQUEMA DE CONEXIÓN</text>
+    <text x="36" y="75" font-size="26" font-weight="700">Del micrófono al archivo</text>
+    <rect x="36" y="105" width="210" height="190" rx="13" fill="#fff" stroke="#b6ccd3" stroke-width="2"/>
+    <rect x="390" y="105" width="216" height="190" rx="13" fill="#fff" stroke="#b6ccd3" stroke-width="2"/>
+    <rect x="750" y="105" width="214" height="190" rx="13" fill="#fff" stroke="#b6ccd3" stroke-width="2"/>
+    <g font-weight="700" font-size="21">
+      <text x="56" y="139">MAX9814</text>
+      <text x="410" y="139">ESP32-S3</text>
+      <text x="770" y="139">Computador</text>
+    </g>
+    <g fill="#566b73" font-size="14">
+      <text x="56" y="163">Micrófono analógico</text>
+      <text x="410" y="163">Conversión y envío</text>
+      <text x="770" y="163">Captura y análisis en Python</text>
+    </g>
+    <g font-size="15" font-weight="700">
+      <text x="223" y="200" text-anchor="end">VDD</text>
+      <text x="223" y="236" text-anchor="end">OUT</text>
+      <text x="223" y="272" text-anchor="end">GND</text>
+      <text x="412" y="200">3V3</text>
+      <text x="412" y="236">GPIO4</text>
+      <text x="412" y="272">GND</text>
+      <text x="678" y="219" text-anchor="middle">USB</text>
+    </g>
+    <g fill="none" stroke-width="3">
+      <path d="M246 195H390" stroke="#a94418"/><path d="M246 231H390" stroke="#057561"/>
+      <path d="M246 267H390" stroke="#455668"/><path d="M606 231H750" stroke="#226495"/>
+    </g>
+    <g>
+      <g fill="#a94418"><circle cx="246" cy="195" r="4"/><circle cx="390" cy="195" r="4"/></g>
+      <g fill="#057561"><circle cx="246" cy="231" r="4"/><circle cx="390" cy="231" r="4"/></g>
+      <g fill="#455668"><circle cx="246" cy="267" r="4"/><circle cx="390" cy="267" r="4"/></g>
+      <g fill="#226495"><circle cx="606" cy="231" r="4"/><circle cx="750" cy="231" r="4"/></g>
+    </g>
+    <g stroke="#226495" stroke-width="2" fill="#e8f4fa">
+      <rect x="789" y="191" width="136" height="72" rx="7"/>
+      <path d="M847 263v10m20-10v10m-36 0h52" fill="none" stroke-linecap="round"/>
+      <path d="M801 230h19l9-12l10 22l10-30l10 37l10-24l10 12l8-5h24" fill="none" stroke="#057561" stroke-linejoin="round"/>
+    </g>
+    <text x="36" y="330" fill="#566b73" font-size="14">GAIN y AR quedan sin conectar en este montaje. Verificar las etiquetas en las placas.</text>
+  </g>
+</svg>

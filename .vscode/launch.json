@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GPS acústico - Interfaz (Python)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/interfaz_gps.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
