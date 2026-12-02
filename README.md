@@ -3,7 +3,7 @@
 ![GPS acústico: estimación de distancia con un parlante](docs/portada.svg)
 
 **Proyecto de Métodos Numéricos · Escuela Politécnica Nacional**  
-**Integrantes:** Sebastián Oña · _[Agregar los demás integrantes]_
+**Integrantes:** Sebastián Oña - Josué Flores - Matías Morillo - Nayeli Preciado
 
 El proyecto estima cómo cambia la distancia entre un parlante y un micrófono. El parlante emite pulsos de frecuencia variable (**chirps**) y el ESP32-S3 envía la señal del micrófono por USB al computador. Python guarda las cuentas ADC originales, detecta la señal buscada y compara dos métodos numéricos para calcular los instantes de llegada.
 
